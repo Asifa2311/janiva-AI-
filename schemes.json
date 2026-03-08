@@ -1,0 +1,94 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "PM-KISAN",
+    "states": ["ALL"],
+    "occupation": ["farmer"],
+    "min_age": 18,
+    "max_income": 200000,
+    "docs": ["Aadhaar", "Bank passbook", "Land record"],
+    "steps": ["Visit nearest CSC or official portal", "Submit Aadhaar + land record", "Verify bank details"]
+  },
+  {
+    "id": "pmfby",
+    "name": "PMFBY Crop Insurance",
+    "states": ["ALL"],
+    "occupation": ["farmer"],
+    "min_age": 18,
+    "docs": ["Aadhaar", "Land record", "Sowing proof"],
+    "steps": ["Register via CSC/bank/portal", "Provide crop and land details", "Pay premium and track status"]
+  },
+  {
+    "id": "ayushman_bharat",
+    "name": "Ayushman Bharat (PM-JAY)",
+    "states": ["ALL"],
+    "occupation": [],
+    "max_income": 250000,
+    "docs": ["Aadhaar", "Ration card (if available)"],
+    "steps": ["Check eligibility at hospital/CSC", "Get e-card issued", "Use at empanelled hospitals"]
+  },
+  {
+    "id": "pmay_g",
+    "name": "PM Awas Yojana (Rural)",
+    "states": ["ALL"],
+    "occupation": [],
+    "max_income": 300000,
+    "docs": ["Aadhaar", "Income proof", "Address proof"],
+    "steps": ["Apply via local panchayat/CSC", "Survey verification", "Installments released after approval"]
+  },
+  {
+    "id": "nps_traders",
+    "name": "PM-SYM (Pension for Workers)",
+    "states": ["ALL"],
+    "occupation": ["worker"],
+    "min_age": 18,
+    "max_income": 200000,
+    "docs": ["Aadhaar", "Bank account"],
+    "steps": ["Enroll at CSC", "Monthly contribution setup", "Pension after 60 years"]
+  },
+  {
+    "id": "scholarship_pre_matric",
+    "name": "Pre-Matric Scholarship",
+    "states": ["ALL"],
+    "occupation": ["student"],
+    "max_income": 250000,
+    "docs": ["Aadhaar", "School ID", "Income certificate"],
+    "steps": ["Apply through scholarship portal/CSC", "Upload documents", "Track approval status"]
+  },
+  {
+    "id": "skill_india",
+    "name": "Skill India Training",
+    "states": ["ALL"],
+    "occupation": ["student", "worker", "other"],
+    "min_age": 15,
+    "docs": ["Aadhaar"],
+    "steps": ["Choose course at center/portal", "Enroll and attend training", "Get certification and placement support"]
+  },
+  {
+    "id": "old_age_pension",
+    "name": "Old Age Pension (State)",
+    "states": ["ALL"],
+    "occupation": ["senior"],
+    "min_age": 60,
+    "max_income": 200000,
+    "docs": ["Aadhaar", "Age proof", "Income proof"],
+    "steps": ["Apply at local office/CSC", "Verification", "Monthly pension transfer"]
+  },
+  {
+    "id": "women_self_help",
+    "name": "Women Self Help Group Support",
+    "states": ["ALL"],
+    "occupation": ["other", "worker"],
+    "docs": ["Aadhaar", "Bank account"],
+    "steps": ["Register SHG at local office", "Open group bank account", "Access training/loans/subsidy support"]
+  },
+  {
+    "id": "free_ration",
+    "name": "Public Distribution (Ration Support)",
+    "states": ["ALL"],
+    "occupation": [],
+    "max_income": 200000,
+    "docs": ["Ration card (if available)", "Aadhaar"],
+    "steps": ["Apply/update ration card at local office", "Verification", "Collect benefits from ration shop"]
+  }
+]
